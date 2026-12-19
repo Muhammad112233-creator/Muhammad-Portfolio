@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Muhammad112233-creator.github.io/Muhammad-Portfolio/sitemap.xml

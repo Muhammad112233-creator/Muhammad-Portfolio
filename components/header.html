@@ -1,0 +1,55 @@
+<!-- ============================================================
+  components/header.html — REFERENCE PARTIAL
+  GitHub Pages cannot process HTML imports without a build step,
+  so this markup is INLINED directly in index.html (<header>).
+  Keep this file in sync if you edit the header in index.html.
+  ============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="container nav-inner">
+    <a href="#home" class="brand" aria-label="Muhammad — home">
+      <img
+        src="assets/images/icons/favicon.svg"
+        alt=""
+        width="34"
+        height="34"
+        class="brand-mark"
+      />
+      <span class="brand-text">MUHAMMAD<em>DEV × DHA</em></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#development" class="nav-link">Development</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#real-estate" class="nav-link">Real Estate</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button
+        id="theme-toggle"
+        class="icon-btn"
+        type="button"
+        aria-label="Toggle dark / light theme"
+      >
+        <i data-lucide="sun" class="icon-sun"></i>
+        <i data-lucide="moon" class="icon-moon"></i>
+      </button>
+      <a class="btn btn-sm btn-primary nav-cta" href="#contact"
+        >Hire / Inquire</a
+      >
+      <button
+        id="nav-toggle"
+        class="icon-btn nav-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </div>
+</header>

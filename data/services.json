@@ -1,0 +1,81 @@
+{
+  "digital": [
+    {
+      "title": "Frontend Website Development",
+      "description": "Custom, hand-coded websites built with modern HTML, CSS and JavaScript.",
+      "icon": "code-2"
+    },
+    {
+      "title": "Responsive Website Design",
+      "description": "Layouts that work beautifully on every screen size, from phones to large displays.",
+      "icon": "monitor-smartphone"
+    },
+    {
+      "title": "UI/UX Design",
+      "description": "Clean, usable interfaces designed around your visitors' goals.",
+      "icon": "pen-tool"
+    },
+    {
+      "title": "Shopify Store Development",
+      "description": "Complete store setup, theme customisation and product configuration.",
+      "icon": "shopping-bag"
+    },
+    {
+      "title": "On-Page SEO",
+      "description": "Titles, meta, headings, internal linking and content structure that rank.",
+      "icon": "file-search"
+    },
+    {
+      "title": "Off-Page SEO",
+      "description": "Ethical authority building and outreach that grows visibility.",
+      "icon": "link-2"
+    },
+    {
+      "title": "Technical SEO",
+      "description": "Sitemaps, structured data, crawl fixes and index health.",
+      "icon": "settings-2"
+    },
+    {
+      "title": "Website Optimization",
+      "description": "Performance tuning for faster loads and better Core Web Vitals.",
+      "icon": "gauge"
+    }
+  ],
+  "realEstate": [
+    {
+      "title": "Property Buying Assistance",
+      "description": "Shortlisting, site visits and negotiation support in DHA Lahore.",
+      "icon": "home"
+    },
+    {
+      "title": "Property Selling",
+      "description": "Market guidance and qualified buyers for your house, plot or apartment.",
+      "icon": "handshake"
+    },
+    {
+      "title": "House Rentals",
+      "description": "Rental houses matched to your family size, budget and preferred phase.",
+      "icon": "key-round"
+    },
+    {
+      "title": "Plot Buying & Selling",
+      "description": "Residential and commercial plots with documentation guidance.",
+      "icon": "map"
+    },
+    {
+      "title": "Apartment Rentals",
+      "description": "Apartments for rent and sale across DHA Lahore.",
+      "icon": "building"
+    },
+    {
+      "title": "Property Consultation",
+      "description": "Honest advice on pricing, location and deal structure before you commit.",
+      "icon": "messages-square"
+    },
+    {
+      "title": "DHA Lahore Property Assistance",
+      "description": "Phase and block level assistance from a DHA-focused specialist.",
+      "icon": "map-pin"
+    }
+  ]
+}

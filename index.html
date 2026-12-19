@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Muhammad — Frontend Web Developer &amp; Real Estate Agent | DHA Lahore
+    </title>
+    <meta
+      name="description"
+      content="Muhammad — Frontend Web Developer, UI/UX Designer, Shopify Developer & SEO Specialist, and professional Real Estate Agent specialising in DHA Lahore. Explore digital projects and DHA Lahore property services."
+    />
+    <meta
+      name="keywords"
+      content="Muhammad, Frontend Developer, UI UX Designer, Shopify Developer, SEO Specialist, Real Estate Agent, DHA Lahore, Property Dealer DHA"
+    />
+    <meta name="author" content="Muhammad" />
+    <link
+      rel="canonical"
+      href="https://Muhammad112233-creator.github.io/Muhammad-Portfolio/"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Muhammad — Frontend Web Developer &amp; Real Estate Agent"
+    />
+    <meta
+      property="og:description"
+      content="Building modern digital experiences and providing professional real estate services in DHA Lahore."
+    />
+    <meta
+      property="og:url"
+      content="https://Muhammad112233-creator.github.io/Muhammad-Portfolio/"
+    />
+    <meta property="og:image" content="assets/images/profile/portrait.svg" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Muhammad — Frontend Web Developer &amp; Real Estate Agent"
+    />
+    <meta
+      name="twitter:description"
+      content="Building modern digital experiences and providing professional real estate services in DHA Lahore."
+    />
+    <meta name="twitter:image" content="assets/images/profile/portrait.svg" />
+
+    <meta name="theme-color" content="#F6F7FB" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/images/icons/favicon.svg"
+    />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/themes.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Structured data (no fabricated facts) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Muhammad",
+        "jobTitle": [
+          "Frontend Web Developer",
+          "UI/UX Designer",
+          "Real Estate Agent"
+        ],
+        "url": "https://Muhammad112233-creator.github.io/Muhammad-Portfolio/",
+        "sameAs": ["https://github.com/Muhammad112233-creator"],
+        "areaServed": {
+          "@type": "Place",
+          "name": "DHA Lahore, Punjab, Pakistan"
+        },
+        "knowsAbout": [
+          "Frontend Development",
+          "UI/UX Design",
+          "Shopify",
+          "SEO",
+          "Real Estate",
+          "DHA Lahore Property"
+        ]
+      }
+    </script>
+
+    <noscript>
+      <style>
+        #intro {
+          display: none !important;
+        }
+        .reveal,
+        [data-reveal] {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <!-- ===================== CINEMATIC INTRO ===================== -->
+    <div id="intro" aria-hidden="true">
+      <div class="intro-bg"></div>
+      <div class="intro-vignette"></div>
+      <div class="intro-content">
+        <p class="intro-kicker" id="intro-kicker" data-i18n="intro.kicker">
+          PERSONAL PORTFOLIO
+        </p>
+        <h1 class="intro-name" id="intro-name" aria-label="Muhammad">
+          MUHAMMAD
+        </h1>
+        <div class="intro-roles">
+          <span
+            class="intro-role intro-role-dev"
+            id="intro-role-dev"
+            data-i18n="intro.dev"
+            >FRONTEND WEB DEVELOPER</span
+          >
+          <span class="intro-divider" aria-hidden="true"></span>
+          <span
+            class="intro-role intro-role-estate"
+            id="intro-role-estate"
+            data-i18n="intro.estate"
+            >REAL ESTATE AGENT</span
+          >
+        </div>
+        <div class="intro-portrait" id="intro-portrait">
+          <img
+            src="assets/images/profile/Muhammad.png"
+            alt=""
+            width="140"
+            height="170"
+          />
+        </div>
+      </div>
+      <button
+        id="skip-intro"
+        class="skip-intro"
+        type="button"
+        data-i18n="intro.skip"
+      >
+        Skip Intro
+      </button>
+    </div>
+
+    <!-- Scroll progress -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Muhammad — home">
+          <img
+            src="assets/images/icons/favicon.svg"
+            alt=""
+            width="34"
+            height="34"
+            class="brand-mark"
+          />
+          <span class="brand-text">MUHAMMAD<em>DEV × DHA</em></span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav-links" id="nav-links">
+            <li>
+              <a href="#home" class="nav-link" data-i18n="nav.home">Home</a>
+            </li>
+            <li>
+              <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+            </li>
+            <li>
+              <a
+                href="#development"
+                class="nav-link"
+                data-i18n="nav.development"
+                >Development</a
+              >
+            </li>
+            <li>
+              <a href="#projects" class="nav-link" data-i18n="nav.projects"
+                >Projects</a
+              >
+            </li>
+            <li>
+              <a href="#real-estate" class="nav-link" data-i18n="nav.realEstate"
+                >Real Estate</a
+              >
+            </li>
+            <li>
+              <a href="#services" class="nav-link" data-i18n="nav.services"
+                >Services</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="nav-link" data-i18n="nav.contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle dark / light theme"
+            data-i18n-attr="aria-label:a11y.theme"
+          >
+            <i data-lucide="sun" class="icon-sun"></i>
+            <i data-lucide="moon" class="icon-moon"></i>
+          </button>
+          <select
+            id="lang-select"
+            class="lang-select"
+            data-i18n-attr="aria-label:nav.language"
+          >
+            <option value="en">English</option>
+            <option value="ur">اردو</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="fr">Français</option>
+            <option value="bn">বাংলা</option>
+          </select>
+          <a
+            class="btn btn-sm btn-primary nav-cta"
+            href="#contact"
+            data-i18n="nav.cta"
+            >Hire / Inquire</a
+          >
+          <button
+            id="nav-toggle"
+            class="icon-btn nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===================== HERO ===================== -->
+      <section id="home" class="has-photo hero section-pad">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-orb orb-dev" aria-hidden="true"></div>
+        <div class="hero-orb orb-estate" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="hero.eyebrow"
+                >Personal Portfolio · Lahore, Pakistan</span
+              >
+            </p>
+            <h1 class="hero-title reveal">MUHAMMAD</h1>
+            <p class="hero-headline reveal">
+              <span class="hl-dev" data-i18n="hero.dev"
+                >Frontend Web Developer</span
+              >
+              <span class="hl-sep" aria-hidden="true">|</span>
+              <span class="hl-estate" data-i18n="hero.estate"
+                >Real Estate Agent</span
+              >
+            </p>
+            <p class="hero-desc reveal" data-i18n="hero.desc">
+              Building modern digital experiences and providing professional
+              real estate services in DHA Lahore.
+            </p>
+            <div class="hero-ctas reveal">
+              <a href="#projects" class="btn btn-primary" data-magnetic>
+                <i data-lucide="code-2"></i
+                ><span data-i18n="hero.ctaProjects"
+                  >Explore My Digital Projects</span
+                >
+              </a>
+              <a
+                href="assets/Muhammad-CV.pdf"
+                class="btn btn-outline"
+                download
+                data-magnetic
+              >
+                <i data-lucide="download"></i
+                ><span data-i18n="cv.download">Download CV</span>
+              </a>
+              <a href="#real-estate" class="btn btn-estate" data-magnetic>
+                <i data-lucide="building-2"></i
+                ><span data-i18n="hero.ctaEstate"
+                  >Explore Real Estate Services</span
+                >
+              </a>
+            </div>
+            <dl class="hero-stats reveal" aria-label="Quick facts">
+              <div class="stat">
+                <dt class="stat-num">
+                  <span data-count="50" id="stat-projects">0</span>+
+                </dt>
+                <dd data-i18n="hero.statGithub">GitHub Projects</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat-num">2</dt>
+                <dd data-i18n="hero.statFields">Professional Fields</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat-num">DHA</dt>
+                <dd data-i18n="hero.statSpec">Lahore Specialist</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-portrait reveal">
+            <div class="portrait-stage" id="portrait-stage">
+              <div class="portrait-glow" data-depth="0.05"></div>
+              <div class="portrait-ring" data-depth="0.12"></div>
+              <div class="portrait-frame" data-depth="0.08">
+                <img
+                  id="portrait-img"
+                  src="assets/images/profile/Muhammad.png"
+                  alt="Portrait of Muhammad — Frontend Developer and Real Estate Agent"
+                  width="420"
+                  height="513"
+                  fetchpriority="high"
+                />
+                <div class="portrait-glare" aria-hidden="true"></div>
+              </div>
+              <div class="portrait-chip chip-dev" data-depth="0.2">
+                <i data-lucide="code-2"></i
+                ><span data-i18n="chip.dev">Frontend Developer</span>
+              </div>
+              <div class="portrait-chip chip-estate" data-depth="0.28">
+                <i data-lucide="key-round"></i
+                ><span data-i18n="hero.estate">Real Estate Agent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two equally-weighted profession cards -->
+        <div class="container profession-cards">
+          <article class="prof-card prof-dev reveal" data-tilt>
+            <div class="prof-icon">
+              <i data-lucide="monitor-smartphone"></i>
+            </div>
+            <h2 data-i18n="pane.devTitle">Frontend Web Development</h2>
+            <ul class="prof-tags">
+              <li>UI/UX Design</li>
+              <li>JavaScript</li>
+              <li>Shopify</li>
+              <li>SEO</li>
+            </ul>
+            <a href="#development" class="prof-link"
+              ><span data-i18n="pane.devLink">View development work</span
+              ><i data-lucide="arrow-right"></i
+            ></a>
+          </article>
+          <article class="prof-card prof-estate reveal" data-tilt>
+            <div class="prof-icon"><i data-lucide="building-2"></i></div>
+            <h2 data-i18n="nav.realEstate">Real Estate</h2>
+            <ul class="prof-tags">
+              <li data-i18n="pane.buy">Property Buying</li>
+              <li data-i18n="pane.sell">Selling</li>
+              <li data-i18n="pane.rent">Rentals</li>
+              <li>DHA Lahore</li>
+            </ul>
+            <a href="#real-estate" class="prof-link"
+              ><span data-i18n="pane.estateLink">View property services</span
+              ><i data-lucide="arrow-right"></i
+            ></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section id="about" class="has-photo section-pad">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="about.eyebrow">About Me</span>
+            </p>
+            <h2 data-i18n-html="about.title">
+              Two Professions.
+              <span class="grad-text">One Standard of Quality.</span>
+            </h2>
+          </header>
+          <div class="about-grid">
+            <div class="about-copy reveal" id="about-copy">
+              <!-- rendered from data/profile.json -->
+            </div>
+            <div class="about-roles reveal">
+              <h3 class="about-roles-title" data-i18n="about.rolesTitle">
+                Professional Identity
+              </h3>
+              <ul class="role-list" id="role-list">
+                <!-- rendered from data/profile.json -->
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FRONTEND DEVELOPMENT / SKILLS ===================== -->
+      <section id="development" class="has-photo section-pad section-alt">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n-html="dev.eyebrow"
+                >Frontend Web Developer &amp; UI/UX Designer</span
+              >
+            </p>
+            <h2 data-i18n-html="dev.title">
+              Digital <span class="grad-dev">Craftsmanship</span>
+            </h2>
+            <p class="section-sub" data-i18n="dev.sub">
+              Modern, responsive, accessible and search-friendly websites —
+              designed and engineered with care.
+            </p>
+          </header>
+          <div class="skills-grid" id="skills-grid">
+            <!-- rendered from data/skills.json -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECTS ===================== -->
+      <section id="projects" class="has-photo section-pad">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="proj.eyebrow">Digital Projects · GitHub</span>
+            </p>
+            <h2 data-i18n-html="proj.title">
+              Selected <span class="grad-dev">Work</span>
+            </h2>
+            <p class="section-sub" data-i18n="proj.sub">
+              A growing collection of 50+ public projects. Browse featured work,
+              filter by category or search the archive.
+            </p>
+          </header>
+
+          <div class="project-controls reveal">
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input
+                type="search"
+                id="project-search"
+                placeholder="Search projects, technologies…"
+                aria-label="Search projects"
+                data-i18n-attr="placeholder:proj.search;aria-label:proj.searchAria"
+              />
+            </div>
+            <div
+              class="pills"
+              id="project-pills"
+              role="tablist"
+              aria-label="Project categories"
+              data-i18n-attr="aria-label:proj.categoriesAria"
+            ></div>
+          </div>
+
+          <p class="api-note" id="github-status" role="status"></p>
+
+          <div class="cards-grid" id="projects-grid"></div>
+
+          <div class="load-more-wrap">
+            <button
+              id="projects-load-more"
+              class="btn btn-outline"
+              type="button"
+            >
+              <i data-lucide="plus"></i
+              ><span data-i18n="proj.loadMore">Load More Projects</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== REAL ESTATE ===================== -->
+      <section id="real-estate" class="has-photo section-pad section-alt">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow eyebrow-estate">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="hero.estate">Real Estate Agent</span>
+            </p>
+            <h2 data-i18n-html="estate.title">
+              DHA Lahore <span class="grad-estate">Specialist</span>
+            </h2>
+            <p class="section-sub" data-i18n="estate.sub">
+              Property buying, selling, rentals and investment consultation
+              across DHA Lahore, Punjab, Pakistan.
+            </p>
+          </header>
+
+          <figure class="dha-banner reveal">
+            <img
+              src="assets/images/real-estate/dha-banner.png"
+              alt="Stylised skyline representing DHA Lahore"
+              loading="lazy"
+              width="1600"
+              height="700"
+            />
+          </figure>
+
+          <div class="dha-panels">
+            <article class="dha-panel reveal" data-tilt>
+              <i data-lucide="home"></i>
+              <h3 data-i18n-html="estate.houseTitle">Houses &amp; Rentals</h3>
+              <p data-i18n="estate.houseText">
+                Houses for sale and rent across DHA phases — matched to your
+                budget, family needs and timeline.
+              </p>
+            </article>
+            <article class="dha-panel reveal" data-tilt>
+              <i data-lucide="map"></i>
+              <h3 data-i18n-html="estate.plotTitle">
+                Plots — Residential &amp; Commercial
+              </h3>
+              <p data-i18n="estate.plotText">
+                Residential and commercial plot buying and selling with clear
+                guidance on phases, blocks and documentation.
+              </p>
+            </article>
+            <article class="dha-panel reveal" data-tilt>
+              <i data-lucide="building"></i>
+              <h3 data-i18n="estate.aptTitle">Apartments</h3>
+              <p data-i18n="estate.aptText">
+                Apartments for sale and rent in DHA Lahore — practical options
+                for living and investment.
+              </p>
+            </article>
+            <article class="dha-panel reveal" data-tilt>
+              <i data-lucide="messages-square"></i>
+              <h3 data-i18n="estate.consTitle">Consultation</h3>
+              <p data-i18n="estate.consText">
+                Property search assistance, deal consultation and honest market
+                guidance before you commit.
+              </p>
+            </article>
+          </div>
+
+          <div class="listings-head reveal">
+            <h3 data-i18n="estate.showcase">Property Showcase</h3>
+            <p
+              class="demo-note"
+              id="listings-note"
+              data-i18n-html="estate.note"
+            >
+              Showing sample listings for demonstration — live inventory is
+              managed in <code>data/properties.json</code>.
+            </p>
+          </div>
+
+          <div class="property-controls reveal">
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input
+                type="search"
+                id="property-search"
+                placeholder="Search area, phase, block…"
+                aria-label="Search properties"
+                data-i18n-attr="placeholder:estate.searchPh;aria-label:estate.searchAria"
+              />
+            </div>
+            <div
+              class="pills"
+              id="property-deal-pills"
+              aria-label="Transaction type"
+              data-i18n-attr="aria-label:estate.dealAria"
+            ></div>
+            <div class="select-row">
+              <label class="select-wrap">
+                <span class="sr-only" data-i18n="estate.typeLabel"
+                  >Property type</span
+                >
+                <select id="property-type">
+                  <option value="all" data-i18n="estate.allTypes">
+                    All Types
+                  </option>
+                </select>
+              </label>
+              <label class="select-wrap">
+                <span class="sr-only" data-i18n="estate.phaseLabel"
+                  >DHA Phase</span
+                >
+                <select id="property-phase">
+                  <option value="all" data-i18n="estate.allPhases">
+                    All DHA Phases
+                  </option>
+                </select>
+              </label>
+              <label class="select-wrap">
+                <span class="sr-only" data-i18n="estate.priceLabel"
+                  >Price range</span
+                >
+                <select id="property-price">
+                  <option value="all" data-i18n="estate.anyPrice">
+                    Any Price
+                  </option>
+                  <option value="0-10000000" data-i18n="estate.under1">
+                    Under 1 Crore
+                  </option>
+                  <option value="10000000-30000000" data-i18n="estate.p13">
+                    1 – 3 Crore
+                  </option>
+                  <option value="30000000-60000000" data-i18n="estate.p36">
+                    3 – 6 Crore
+                  </option>
+                  <option value="60000000-99999999999" data-i18n="estate.p6">
+                    6 Crore +
+                  </option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="cards-grid" id="properties-grid"></div>
+        </div>
+      </section>
+
+      <!-- ===================== SERVICES ===================== -->
+      <section id="services" class="has-photo section-pad">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="nav.services">Services</span>
+            </p>
+            <h2 data-i18n-html="svc.title">
+              What I <span class="grad-text">Offer</span>
+            </h2>
+          </header>
+          <div class="services-cols">
+            <div class="services-col reveal">
+              <h3 class="services-col-title grad-dev">
+                <i data-lucide="code-2"></i
+                ><span data-i18n="svc.digital">Digital Services</span>
+              </h3>
+              <div class="service-cards" id="digital-services"></div>
+            </div>
+            <div class="services-col reveal">
+              <h3 class="services-col-title grad-estate">
+                <i data-lucide="building-2"></i
+                ><span data-i18n="svc.estate">Real Estate Services</span>
+              </h3>
+              <div class="service-cards" id="estate-services"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== EXPERIENCE & EDUCATION (hidden when no data) ===================== -->
+      <section id="experience" class="has-photo section-pad section-alt" hidden>
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="exp.eyebrow">Background</span>
+            </p>
+            <h2 data-i18n-html="exp.title">
+              Experience &amp; <span class="grad-text">Education</span>
+            </h2>
+          </header>
+          <div class="services-cols">
+            <div class="services-col reveal" id="experience-col">
+              <h3 class="services-col-title">
+                <i data-lucide="briefcase"></i
+                ><span data-i18n="exp.experience">Experience</span>
+              </h3>
+              <div class="service-cards" id="experience-list"></div>
+            </div>
+            <div class="services-col reveal" id="education-col">
+              <h3 class="services-col-title">
+                <i data-lucide="graduation-cap"></i
+                ><span data-i18n="exp.education">Education</span>
+              </h3>
+              <div class="service-cards" id="education-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section id="contact" class="has-photo section-pad section-alt">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">
+              <span class="eyebrow-dot"></span
+              ><span data-i18n="nav.contact">Contact</span>
+            </p>
+            <h2 data-i18n-html="contact.title">
+              Let's Work <span class="grad-text">Together</span>
+            </h2>
+            <p class="section-sub" data-i18n="contact.sub">
+              Website project, design, SEO — or a property inquiry in DHA
+              Lahore. Choose your inquiry type below.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <a
+                class="contact-card"
+                id="contact-email-card"
+                href="muhammaddev369@gmail.com"
+              >
+                <i data-lucide="mail"></i>
+                <div>
+                  <strong data-i18n="contact.email">Email</strong
+                  ><span id="contact-email-text">muhammaddev369@gmail.com</span>
+                </div>
+              </a>
+              <a
+                class="contact-card"
+                id="contact-whatsapp-card"
+                href="https://wa.me/03238883327"
+                target="_blank"
+                rel="noopener"
+              >
+                <i data-lucide="message-circle"></i>
+                <div>
+                  <strong>WhatsApp</strong
+                  ><span id="contact-whatsapp-text">0323 888 3327</span>
+                </div>
+              </a>
+              <a
+                class="contact-card"
+                id="contact-github-card"
+                href="https://github.com/Muhammad112233-creator"
+                target="_blank"
+                rel="noopener"
+              >
+                <i data-lucide="github"></i>
+                <div>
+                  <strong>GitHub</strong
+                  ><span>github.com/Muhammad112233-creator</span>
+                </div>
+              </a>
+              <a
+                class="contact-card"
+                id="contact-linkedin-card"
+                href="https://www.linkedin.com/in/muhammaddev"
+                target="_blank"
+                rel="noopener"
+                hidden
+              >
+                <i data-lucide="linkedin"></i>
+                <div>
+                  <strong>LinkedIn</strong
+                  ><span id="contact-linkedin-text">muhammaddev</span>
+                </div>
+              </a>
+            </div>
+
+            <form class="contact-form reveal" id="contact-form" novalidate>
+              <div class="form-row">
+                <label class="field">
+                  <span data-i18n="contact.name">Your Name *</span>
+                  <input
+                    type="text"
+                    name="name"
+                    id="cf-name"
+                    required
+                    autocomplete="name"
+                    placeholder="e.g. Ali Raza"
+                  />
+                </label>
+                <label class="field">
+                  <span data-i18n="contact.emailOpt"
+                    >Your Email (optional)</span
+                  >
+                  <input
+                    type="email"
+                    name="email"
+                    id="cf-email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                  />
+                </label>
+              </div>
+              <label class="field">
+                <span data-i18n="contact.inquiry">Inquiry Type *</span>
+                <select name="inquiry" id="cf-inquiry" required>
+                  <option value="" data-i18n="contact.selectInq">
+                    Select an inquiry type…
+                  </option>
+                  <option value="Website Development" data-i18n="inq.web">
+                    Website Development
+                  </option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="SEO">SEO</option>
+                  <option value="Shopify">Shopify</option>
+                  <option value="Property Buying" data-i18n="inq.buy">
+                    Property Buying
+                  </option>
+                  <option value="Property Selling" data-i18n="inq.sell">
+                    Property Selling
+                  </option>
+                  <option value="Property Rental" data-i18n="inq.rent">
+                    Property Rental
+                  </option>
+                  <option value="General Inquiry" data-i18n="inq.general">
+                    General Inquiry
+                  </option>
+                </select>
+              </label>
+              <label class="field">
+                <span data-i18n="contact.message">Message *</span>
+                <textarea
+                  name="message"
+                  id="cf-message"
+                  rows="5"
+                  required
+                  placeholder="Tell me about your project or property requirement…"
+                  data-i18n-attr="placeholder:contact.msgPh"
+                ></textarea>
+              </label>
+              <p class="form-feedback" id="form-feedback" role="alert"></p>
+              <div class="form-actions">
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  data-channel="email"
+                >
+                  <i data-lucide="send"></i
+                  ><span data-i18n="contact.sendEmail">Send via Email</span>
+                </button>
+                <button
+                  type="submit"
+                  class="btn btn-whatsapp"
+                  data-channel="whatsapp"
+                >
+                  <i data-lucide="message-circle"></i
+                  ><span data-i18n="contact.sendWa">Send via WhatsApp</span>
+                </button>
+              </div>
+              <p class="form-hint" data-i18n="contact.formNote">
+                This static site has no server — messages open in your email app
+                or WhatsApp.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== OFFICE LOCATION ===================== -->
+    <section
+      id="office"
+      class="section-pad section-alt"
+      aria-labelledby="office-title"
+      hidden
+    >
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-dot"></span
+            ><span data-i18n="office.eyebrow">Visit Our Office</span>
+          </p>
+          <h2 id="office-title" data-i18n-html="office.title">
+            Find Our <span class="grad-estate">Office</span>
+          </h2>
+          <p class="section-sub" data-i18n="office.sub">
+            Meet in person for property consultations in DHA Lahore. Open the
+            map for directions.
+          </p>
+        </header>
+        <div class="office-card reveal">
+          <div class="office-map">
+            <img
+              id="office-preview"
+              src="assets/images/real-estate/office-map.jpg"
+              width="960"
+              height="600"
+              loading="lazy"
+              decoding="async"
+              alt="Street map showing the office location"
+            />
+            <iframe
+              id="office-map"
+              title="Office location on Google Maps"
+              data-i18n-attr="title:office.frameTitle"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              hidden
+            ></iframe>
+          </div>
+          <div class="office-bar">
+            <div class="office-name">
+              <i data-lucide="map-pin"></i
+              ><strong id="office-name">A&amp;A Properties</strong>
+            </div>
+            <div class="office-actions">
+              <button
+                id="office-interactive"
+                class="btn btn-outline"
+                type="button"
+              >
+                <i data-lucide="map"></i
+                ><span data-i18n="office.interactive"
+                  >Explore interactive map</span
+                >
+              </button>
+              <a
+                id="office-link"
+                class="btn btn-estate"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                ><i data-lucide="external-link"></i
+                ><span data-i18n="office.open">Open in Google Maps</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img
+            src="assets/images/icons/favicon.svg"
+            alt=""
+            width="40"
+            height="40"
+          />
+          <div>
+            <strong>MUHAMMAD</strong>
+            <p data-i18n="footer.role">
+              Frontend Web Developer · Real Estate Agent — DHA Lahore
+            </p>
+          </div>
+        </div>
+        <ul class="footer-links">
+          <li>
+            <a href="#projects" data-i18n="footer.digital">Digital Projects</a>
+          </li>
+          <li>
+            <a href="#real-estate" data-i18n="nav.realEstate">Real Estate</a>
+          </li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="footer-social" id="footer-social"></div>
+      </div>
+      <div class="container footer-bottom">
+        <p data-i18n-html="footer.copy">
+          © <span id="year"></span> Muhammad-Portfolio. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ===================== PROJECT MODAL ===================== -->
+    <div
+      class="modal"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pm-title"
+      hidden
+    >
+      <div class="modal-overlay" data-close></div>
+      <div class="modal-panel">
+        <button
+          class="icon-btn modal-close"
+          type="button"
+          data-close
+          aria-label="Close project details"
+          data-i18n-attr="aria-label:a11y.closeProject"
+        >
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal-media"><img id="pm-image" src="" alt="" /></div>
+        <div class="modal-body">
+          <p class="modal-cat" id="pm-category"></p>
+          <h3 id="pm-title"></h3>
+          <p id="pm-description"></p>
+          <div class="tag-row" id="pm-stack"></div>
+          <dl class="modal-meta">
+            <div>
+              <dt data-i18n="modal.status">Status</dt>
+              <dd id="pm-status"></dd>
+            </div>
+            <div>
+              <dt data-i18n="modal.updated">Last Updated</dt>
+              <dd id="pm-updated"></dd>
+            </div>
+          </dl>
+          <div class="modal-actions">
+            <a
+              id="pm-live"
+              class="btn btn-primary"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              ><i data-lucide="external-link"></i
+              ><span data-i18n="proj.liveDemo">Live Demo</span></a
+            >
+            <a
+              id="pm-repo"
+              class="btn btn-outline"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              ><i data-lucide="github"></i
+              ><span data-i18n="proj.repoFull">GitHub Repository</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PROPERTY MODAL ===================== -->
+    <div
+      class="modal"
+      id="property-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="prm-title"
+      hidden
+    >
+      <div class="modal-overlay" data-close></div>
+      <div class="modal-panel">
+        <button
+          class="icon-btn modal-close"
+          type="button"
+          data-close
+          aria-label="Close property details"
+          data-i18n-attr="aria-label:a11y.closeProperty"
+        >
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal-media"><img id="prm-image" src="" alt="" /></div>
+        <div class="modal-body">
+          <p class="modal-cat" id="prm-badges"></p>
+          <h3 id="prm-title"></h3>
+          <p class="modal-price" id="prm-price"></p>
+          <ul class="spec-list" id="prm-specs"></ul>
+          <p id="prm-description"></p>
+          <div class="modal-actions">
+            <a
+              id="prm-whatsapp"
+              class="btn btn-whatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              ><i data-lucide="message-circle"></i
+              ><span data-i18n="estate.inquireWa">Inquire on WhatsApp</span></a
+            >
+            <a id="prm-call" class="btn btn-outline" href="tel:+923238883327"
+              ><i data-lucide="phone"></i>0323 888 3327</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- External libraries (pinned, each optional — site degrades gracefully) -->
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/lucide@0.462.0/dist/umd/lucide.min.js"
+    ></script>
+
+    <!-- Application modules (order matters) -->
+    <script defer src="js/config.js"></script>
+    <script defer src="js/utilities.js"></script>
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/theme.js"></script>
+    <script defer src="js/loader.js"></script>
+    <script defer src="js/navigation.js"></script>
+    <script defer src="js/cursor.js"></script>
+    <script defer src="js/portrait.js"></script>
+    <script defer src="js/filters.js"></script>
+    <script defer src="js/github.js"></script>
+    <script defer src="js/projects.js"></script>
+    <script defer src="js/real-estate.js"></script>
+    <script defer src="js/contact.js"></script>
+    <script defer src="js/animations.js"></script>
+    <script defer src="js/performance.js"></script>
+    <script defer src="js/main.js"></script>
+  </body>
+</html>

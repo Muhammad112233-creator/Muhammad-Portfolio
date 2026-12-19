@@ -1,0 +1,339 @@
+/* ============================================================
+   responsive.css — tablet & mobile layout
+   Breakpoints: 1280 (small laptop) · 1024 (tablet landscape,
+   mobile menu) · 768 (tablet portrait) · 560 (phones) · 380 (small phones)
+   ============================================================ */
+
+/* Stop any accidental sideways scroll on small screens */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+/* Grid and flex children may shrink below their content width */
+.hero-inner > *,
+.about-grid > *,
+.cards-grid > *,
+.skills-grid > *,
+.dha-panels > *,
+.service-cards > *,
+.contact-grid > *,
+.form-row > * {
+  min-width: 0;
+}
+.portrait-stage {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* ---------------- Large tablets & small laptops ---------------- */
+@media (max-width: 1280px) {
+  .container {
+    padding-inline: clamp(1.2rem, 4vw, 2rem);
+  }
+}
+
+/* ---------------- Tablet landscape: mobile menu takes over ---------------- */
+@media (max-width: 1024px) {
+  .nav {
+    position: fixed;
+    inset: var(--header-h) 0 auto 0;
+    margin: 0;
+    pointer-events: none;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 1rem 4%;
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-12px);
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s var(--ease),
+      visibility 0.3s;
+  }
+  .site-header.nav-open .nav {
+    pointer-events: auto;
+  }
+  .site-header.nav-open .nav-links {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+  }
+  .nav-link {
+    display: block;
+    padding: 0.85rem 1rem;
+    font-size: 1rem;
+  }
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .nav-cta {
+    display: none;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-desc {
+    margin-inline: auto;
+  }
+  .hero-portrait {
+    order: -1;
+  }
+  .portrait-stage {
+    width: min(320px, 74vw);
+  }
+  .chip-dev {
+    left: -4%;
+  }
+  .chip-estate {
+    right: -4%;
+  }
+  .dha-panels {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-stats {
+    justify-content: center;
+  }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-brand {
+    flex-direction: column;
+  }
+  .footer-links {
+    justify-content: center;
+  }
+}
+
+/* ---------------- Tablet portrait ---------------- */
+@media (max-width: 768px) {
+  .profession-cards {
+    grid-template-columns: 1fr;
+  }
+  .services-cols {
+    grid-template-columns: 1fr;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .hero-stats {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem 2rem;
+  }
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .section-pad {
+    padding: clamp(4rem, 9vw, 5.5rem) 0;
+  }
+}
+
+/* ---------------- Phones ---------------- */
+@media (max-width: 560px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .dha-panels {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding-top: calc(var(--header-h) + 2rem);
+  }
+  .hero-title {
+    font-size: clamp(2.5rem, 13vw, 3.6rem);
+  }
+  .eyebrow {
+    letter-spacing: 0.14em;
+    font-size: 0.7rem;
+  }
+  .hero-ctas {
+    width: 100%;
+  }
+  .hero-ctas .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .select-row {
+    width: 100%;
+  }
+  .select-wrap,
+  .select-wrap select {
+    width: 100%;
+  }
+  .search-box {
+    max-width: none;
+    width: 100%;
+  }
+  .skills-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  .modal {
+    padding: 0.6rem;
+  }
+  .modal-panel {
+    max-height: 92vh;
+    max-height: 92dvh;
+  }
+  .modal-meta {
+    gap: 1.2rem;
+    flex-wrap: wrap;
+  }
+  .listings-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 0.2rem;
+  }
+  .pills::-webkit-scrollbar {
+    display: none;
+  }
+  .pill {
+    flex: 0 0 auto;
+  }
+  .footer-social {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ---------------- Small phones (320–380px) ---------------- */
+@media (max-width: 420px) {
+  .container {
+    padding-inline: 1rem;
+  }
+  .nav-inner {
+    gap: 0.6rem;
+  }
+  .brand {
+    min-width: 0;
+    gap: 0.5rem;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
+  .brand-text {
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .brand-text em {
+    font-size: 0.5rem;
+    letter-spacing: 0.2em;
+  }
+  .nav-actions {
+    gap: 0.4rem;
+    flex-shrink: 0;
+  }
+  .icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+  .portrait-chip {
+    font-size: 0.7rem;
+    padding: 0.45rem 0.7rem;
+  }
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .btn {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.88rem;
+  }
+  .stat-num {
+    font-size: 1.4rem;
+  }
+}
+
+/* ---------------- Touch devices: comfortable tap targets ---------------- */
+@media (pointer: coarse) {
+  .btn,
+  .icon-btn,
+  .pill,
+  .nav-link,
+  .nav-toggle {
+    min-height: 44px;
+  }
+  .icon-btn {
+    min-width: 44px;
+  }
+  .nav-link {
+    display: flex;
+    align-items: center;
+  }
+  .contact-card,
+  .property-card,
+  .project-card {
+    -webkit-tap-highlight-color: transparent;
+  }
+  select,
+  input,
+  textarea {
+    font-size: 16px;
+  } /* prevents iOS zoom on focus */
+}
+
+/* Respect the device's safe areas on notched phones */
+@supports (padding: max(0px)) {
+  .site-header {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  .modal {
+    padding-bottom: max(0.6rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* ---- Header fit for translated labels on very small phones ---- */
+@media (max-width: 380px) {
+  .brand-text {
+    display: none;
+  }
+  .lang-select {
+    width: 92px;
+    max-width: 92px;
+    font-size: 0.78rem;
+    padding-inline: 0.6rem 1.6rem;
+  }
+  html[dir="rtl"] .lang-select {
+    padding-inline: 1.6rem 0.6rem;
+  }
+}

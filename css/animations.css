@@ -1,0 +1,223 @@
+/* ============================================================
+   animations.css — cinematic intro, reveals, keyframes
+   ============================================================ */
+
+/* ---------------- Cinematic intro ---------------- */
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #050508;
+  overflow: hidden;
+  transition:
+    opacity 0.7s ease,
+    visibility 0.7s;
+}
+#intro.intro-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.intro-bg {
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(circle at 30% 40%, rgba(0, 212, 255, 0.1), transparent 45%),
+    radial-gradient(
+      circle at 70% 60%,
+      rgba(108, 99, 255, 0.12),
+      transparent 45%
+    );
+  animation: introDrift 7s ease-in-out infinite alternate;
+}
+@keyframes introDrift {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(2%, 1%, 0) scale(1.06);
+  }
+}
+.intro-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 45%, #050508 100%);
+}
+
+.intro-content {
+  position: relative;
+  text-align: center;
+  padding: 1rem;
+}
+.intro-kicker {
+  font-size: 0.8rem;
+  letter-spacing: 0.55em;
+  color: #a1a1aa;
+  margin-bottom: 1.2rem;
+  opacity: 0;
+}
+.intro-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(3rem, 11vw, 7rem);
+  letter-spacing: 0.06em;
+  color: #f5f5f7;
+  text-shadow: 0 0 60px rgba(0, 212, 255, 0.35);
+}
+.intro-name .char {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(30px);
+}
+.intro-roles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.4rem;
+  flex-wrap: wrap;
+}
+.intro-role {
+  font-size: clamp(0.75rem, 2.4vw, 0.95rem);
+  letter-spacing: 0.3em;
+  opacity: 0;
+  transform: translateY(14px);
+}
+.intro-role-dev {
+  color: #00d4ff;
+}
+.intro-role-estate {
+  color: #8b7cff;
+}
+.intro-divider {
+  width: 44px;
+  height: 1px;
+  background: linear-gradient(90deg, #00d4ff, #8b7cff);
+  opacity: 0;
+}
+.intro-portrait {
+  margin-top: 2rem;
+  opacity: 0;
+  transform: scale(0.85);
+  filter: blur(10px);
+}
+.intro-portrait img {
+  width: 120px;
+  height: 146px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-inline: auto;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.6),
+    0 0 50px rgba(108, 99, 255, 0.3);
+}
+
+.skip-intro {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 5;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  color: #a1a1aa;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.04);
+  transition:
+    color 0.25s,
+    border-color 0.25s;
+}
+.skip-intro:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Reduced motion: show everything immediately */
+@media (prefers-reduced-motion: reduce) {
+  .intro-kicker,
+  .intro-role,
+  .intro-divider,
+  .intro-portrait,
+  .intro-name .char {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+  .intro-bg {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------------- Scroll reveals (GSAP enhances these) ---------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+}
+.reveal.revealed,
+.no-gsap .reveal {
+  opacity: 1;
+  transform: none;
+}
+.no-gsap .reveal {
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s var(--ease);
+}
+
+/* ---------------- Card entrance ---------------- */
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.card-enter {
+  animation: cardIn 0.5s var(--ease) both;
+}
+
+/* ---------------- Floating portrait chips ---------------- */
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(-6px);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+.portrait-chip {
+  animation: floatY 5s ease-in-out infinite;
+}
+.chip-estate {
+  animation-delay: -2.5s;
+}
+
+/* ---------------- Orb pulse ---------------- */
+@keyframes orbPulse {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 0.42;
+  }
+}
+.hero-orb {
+  animation: orbPulse 8s ease-in-out infinite;
+}

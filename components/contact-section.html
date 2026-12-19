@@ -1,0 +1,26 @@
+<!-- ============================================================
+  components/contact-section.html — REFERENCE PARTIAL
+  Inlined in index.html (section#contact). Keep in sync when
+  editing. The form logic lives in js/contact.js and uses
+  mailto: / WhatsApp — there is no backend by design.
+  ============================================================ -->
+<section id="contact" class="section-pad section-alt">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>Contact</p>
+      <h2>Let's Work <span class="grad-text">Together</span></h2>
+      <p class="section-sub">
+        Website project, design, SEO — or a property inquiry in DHA Lahore.
+      </p>
+    </header>
+    <div class="contact-grid">
+      <div class="contact-info reveal" id="contact-info">
+        <!-- cards rendered/updated by js/contact.js -->
+      </div>
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <!-- fields: name, email (optional), inquiry type, message -->
+        <!-- submit buttons: Send via Email / Send via WhatsApp -->
+      </form>
+    </div>
+  </div>
+</section>

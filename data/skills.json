@@ -1,0 +1,46 @@
+[
+  { "name": "HTML5", "note": "Semantic markup", "icon": "file-code-2" },
+  {
+    "name": "CSS3",
+    "note": "Modern layouts & animation",
+    "icon": "paintbrush"
+  },
+  { "name": "JavaScript", "note": "ES6+ interactive apps", "icon": "braces" },
+  {
+    "name": "Responsive Web Design",
+    "note": "Mobile-first, all devices",
+    "icon": "monitor-smartphone"
+  },
+  {
+    "name": "UI/UX Design",
+    "note": "Wireframes to polished UI",
+    "icon": "pen-tool"
+  },
+  { "name": "Shopify", "note": "Store setup & themes", "icon": "shopping-bag" },
+  {
+    "name": "On-Page SEO",
+    "note": "Content & meta optimisation",
+    "icon": "file-search"
+  },
+  {
+    "name": "Off-Page SEO",
+    "note": "Authority & link building",
+    "icon": "link-2"
+  },
+  {
+    "name": "Technical SEO",
+    "note": "Crawlability & structured data",
+    "icon": "settings-2"
+  },
+  {
+    "name": "Website Optimization",
+    "note": "Speed & Core Web Vitals",
+    "icon": "gauge"
+  },
+  { "name": "GitHub", "note": "Version control & Pages", "icon": "github" },
+  {
+    "name": "Frontend Development",
+    "note": "End-to-end site builds",
+    "icon": "layout-template"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "Muhammad — Frontend Developer & Real Estate Agent",
+  "short_name": "Muhammad",
+  "description": "Dual-profession portfolio: Frontend Web Development and DHA Lahore Real Estate.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#0A0A0F",
+  "icons": [
+    {
+      "src": "assets/images/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

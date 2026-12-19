@@ -1,0 +1,18 @@
+{
+  "name": "Muhammad",
+  "location": "Lahore, Punjab, Pakistan",
+  "bio": [
+    "I am Muhammad — a professional working across two fields I genuinely care about: frontend web development and real estate in DHA Lahore.",
+    "As a <strong>Frontend Web Developer and UI/UX Designer</strong>, I build modern, responsive, fast and accessible websites. My toolkit includes HTML5, CSS3, JavaScript, Shopify development and complete SEO — on-page, off-page and technical. I care about clean code, thoughtful design and measurable results.",
+    "As a <strong>Real Estate Agent specialising in DHA Lahore</strong>, I help clients buy, sell and rent houses, plots and apartments. I provide honest property consultation, search assistance and deal guidance, focused specifically on DHA Lahore's phases and blocks.",
+    "Both professions share the same principle: understand what the client actually needs, communicate clearly, and deliver exactly what was promised."
+  ],
+  "roles": [
+    { "label": "Frontend Web Developer", "icon": "code-2" },
+    { "label": "UI/UX Designer", "icon": "palette" },
+    { "label": "Shopify Developer", "icon": "shopping-bag" },
+    { "label": "SEO Specialist", "icon": "search" },
+    { "label": "Real Estate Agent", "icon": "key-round" },
+    { "label": "DHA Lahore Property Specialist", "icon": "map-pin" }
+  ]
+}
