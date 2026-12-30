@@ -1,6 +1,20 @@
 [
   {
     "id": "portfolio-website",
+    "name": "stress-remover",
+    "description": "stress-remover-musical-game",
+    "image": "assets/images/projects/stress-remover.png",
+    "video": "",
+    "repoUrl": "https://github.com/Muhammad112233-creator/stress-remover/",
+    "liveUrl": "https://muhammad112233-creator.github.io/stress-remover/",
+    "stack": ["HTML5", "CSS3", "JavaScript"],
+    "category": "Frontend Development",
+    "featured": true,
+    "status": "Active",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "portfolio-website",
     "name": "megamart-3d",
     "description": "A 3D Superstore.",
     "image": "assets/images/projects/megamart-3d.png",
