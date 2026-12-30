@@ -1,6 +1,20 @@
 [
   {
     "id": "portfolio-website",
+    "name": "megamart-3d",
+    "description": "A 3D Superstore.",
+    "image": "assets/images/projects/megamart-3d.png",
+    "video": "",
+    "repoUrl": "https://github.com/Muhammad112233-creator/megamart-3d/",
+    "liveUrl": "https://muhammad112233-creator.github.io/megamart-3d/",
+    "stack": ["HTML5", "CSS3", "JavaScript"],
+    "category": "Frontend Development",
+    "featured": true,
+    "status": "Active",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "portfolio-website",
     "name": "seatscene-3d",
     "description": "SeatScene is a complete, production-quality **frontend-only** ticket booking demo with two fully interactive 3D environments",
     "image": "assets/images/projects/seatscene-3d.png",
@@ -11,7 +25,7 @@
     "category": "Frontend Development",
     "featured": true,
     "status": "Active",
-    "updated": "2026-12-01"
+    "updated": "2026-12-23"
   },
   {
     "id": "portfolio-website",
